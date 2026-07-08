@@ -1,8 +1,8 @@
-# Git Practice
+# 🚀 Git Practice
 
-This repository is created to learn Git and GitHub.
+This repository contains my Git & GitHub learning journey.
 
-## Topics Learned
+## 📚 Topics Learned
 
 - Git Init
 - Git Status
@@ -15,6 +15,12 @@ This repository is created to learn Git and GitHub.
 - Git Merge
 - .gitignore
 
-## Author
+## 🛠️ Tools
 
-Mayur Suryavanshi
+- Git
+- GitHub
+- VS Code
+
+## 👨‍💻 Author
+
+**Mayur Suryavanshi**
